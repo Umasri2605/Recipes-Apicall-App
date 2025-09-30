@@ -1,7 +1,5 @@
 import React from "react"
 import Recipeslist from "./Recipes"
-
-
 function App() {
   return(
     <div className="border border-3 m-5 p-5 border-success">
