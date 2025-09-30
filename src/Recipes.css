@@ -1,0 +1,14 @@
+.recipes-list{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+}
+.recipes-list li{
+    width:300px;
+    padding:10px;
+    list-style: none;
+    text-align: center;
+    background-color: white;
+    margin-bottom: 10px; 
+    
+}
