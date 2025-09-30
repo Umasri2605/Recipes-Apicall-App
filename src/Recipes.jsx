@@ -8,7 +8,7 @@ function Recipeslist(){
     .then((res)=>res.json())
     .then((data)=>{
      setrecipes([...data.recipes]);
-  })
+  });
 },[])
 
   return(
@@ -33,4 +33,4 @@ function Recipeslist(){
     </div>
   )
 }
-export default Recipeslist;
+export default Recipeslist
