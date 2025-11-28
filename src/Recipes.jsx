@@ -12,8 +12,8 @@ function Recipeslist(){
 },[])
 
   return(
-    <div className="border border-1 border-info p-4 m-4 bg-light" >
-    <h1>Recipes Length:{recipes.length}</h1>
+    <div className="border border-1 border-secondary p-4 m-4 bg-light" >
+    {/* <h1>Recipes Length:{recipes.length}</h1> */}
     <ul className="recipes-list">
     {
       recipes.map((recipe)=>{
